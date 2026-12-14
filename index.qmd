@@ -43,11 +43,10 @@ The website contains numerous wildfire data excel spreadsheets, for the purpose 
 
 ```{=html}
 This project set out to investigate whether the number of English wildfires increased with the year, along with whether rural or urban English areas experience more wildfires. 
-
-Note: Because of the specific research question, the only excel sheet used was “Data – casualties”. 
 ```
 
 ```         
+Note: Because of the specific research question, the only excel sheet used was “Data – casualties”. 
 ```
 
 ## Data Preparation

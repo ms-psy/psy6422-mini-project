@@ -22,7 +22,7 @@ This project analyses Wildfire data in urban and non-urban areas from 2010 to 20
 
 - PSY6422_mini_project.html : The rendered output project file
 
-#### Prerequisites 
+#### Prerequisites
 
 Before reproducing this analysis, please have the following packages installed:
 
@@ -32,13 +32,13 @@ Before reproducing this analysis, please have the following packages installed:
 
 - **`ggplot2`**
 
--  **`plotly`**
+- **`plotly`**
 
--  **`ggtext`**
+- **`ggtext`**
 
--  **`ggpubr`**
+- **`ggpubr`**
 
--  **`forcats`**
+- **`forcats`**
 
 - **`dplyr`**
 
